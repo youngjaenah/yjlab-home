@@ -3,23 +3,37 @@
     <channel>
         <title>MoonGuide</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Fri, 04 Dec 2026 21:14:30 +0900</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Added</h3>
+<ul>
+<li>Holding position while the Moon is hidden. After about 2 minutes of guiding, MoonGuide knows how fast the Moon drifts; when a cloud hides the Moon it keeps cancelling that drift and returns to normal guiding when the Moon is visible again. It stops after 10 minutes without the Moon (Settings ▸ When the Moon Is Hidden), and can be turned off there. This is new and has only been tested in simulation so far; stay with the mount the first times you rely on it.</li>
+<li>Simulation scenario "Passing clouds".</li>
+<li>About MoonGuide shows who makes the app and links to yjlab.io/moonguide.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>A session now takes two clicks. Connect also starts the preview and Moon detection, and Start Guiding calibrates first when needed ("Calibrate &amp; Guide") and uses the Moon's current position as the target when none is set. Preview, detection, target and calibration remain available as separate steps in the More menu.</li>
+<li>The expected Moon size now comes from the guide scope's aperture and focal ratio (default 30 mm f/5) and the camera's pixel size and binning, instead of a radius range in pixels. A range that had been changed by hand is kept; it can still be set by hand under Advanced.</li>
+<li>Settings show the four values that matter for most setups; the rest are under Advanced.</li>
+</ul>
+]]></description>
+            <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide-1.0.1.dmg" length="3629922" type="application/octet-stream" sparkle:edSignature="OXX8zcaH59ygV3uRkKiBd5+5nTxn89dSYVT4CbpuRSSEiuTjl8zwjeMV0CBa8PGF0ClwCYeUJbLJFYlpKTWyDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide2-1.delta" sparkle:deltaFrom="1" length="231926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wiEYVqW7wsqB9AHiDohVTWitowIxK3BpPrCVUR8Ljo1C2VoKQ9MDICB4wTH8RN4Rz12Y04LEwnvUhvozMyhHCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Sun, 08 Nov 2026 22:26:55 +0900</pubDate>
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Added</h3>
-<ul>
-<li>Lunar disk autoguiding through a ZWO camera's ST-4 port: detect the Moon, calibrate, set a target and guide.</li>
-<li>Monochrome and color ZWO cameras. A color camera's raw Bayer image is turned into a gray image, so the Moon shows no color checkerboard.</li>
-<li>Daytime and twilight Moon detection.</li>
-<li>Camera controls with Moon-based Auto exposure and gain.</li>
-<li>Lunar limb focus indicator.</li>
-<li>Simulation and replay modes for trying MoonGuide without hardware.</li>
-<li>In-app updates (MoonGuide ▸ Check for Updates…). Updates never interrupt calibration or guiding.</li>
-</ul>
-]]></description>
             <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide-1.0.dmg" length="3572370" type="application/octet-stream" sparkle:edSignature="2qHkO4eOIoaZehq5KavWIJuScF4yIIHY6noqDga6DaQPm0+ffwW8OiZpzls/nlshCfluzcK8C9AELupS/r9VAA=="/>
         </item>
     </channel>

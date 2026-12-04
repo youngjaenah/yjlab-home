@@ -328,7 +328,7 @@
           <a class="btn btn-primary" href="/moonguide/downloads/MoonGuide.dmg">Free download</a>
           <button class="btn btn-ghost" id="rn-open" type="button" aria-haspopup="dialog">Release notes</button>
         </div>
-        <p class="cta-meta reveal d4">Free · Version 1.0 · macOS 15 Sequoia or later · Apple Silicon · Notarized by Apple</p>
+        <p class="cta-meta reveal d4">Free · Version 1.0.1 · macOS 15 Sequoia or later · Apple Silicon · Notarized by Apple</p>
       </div>
       <div class="hero-visual reveal d3">
         <img src="../images/moonguide-icon.png" alt="MoonGuide app icon" />
@@ -402,7 +402,7 @@
       </div>
 
       <ul class="need-notes">
-        <li><strong>Frame the whole Moon.</strong> The default settings expect a Moon about 280–400 px across, for example a 4 µm-pixel camera on a guide scope of about 150 mm focal length. For other setups, change the Moon size in Settings.</li>
+        <li><strong>Frame the whole Moon.</strong> MoonGuide works out how large the Moon should appear from your guide scope and the camera's pixel size. The default is a 30 mm f/5 guide scope (150 mm focal length); for another scope, enter its aperture and focal ratio in Settings.</li>
         <li><strong>No drivers to install.</strong> The ZWO camera library is built into the app.</li>
         <li><strong>In daylight,</strong> a red or infrared-pass filter is strongly recommended. It makes the Moon stand out much more against a blue sky.</li>
         <li><strong>Not tested yet:</strong> equatorial mounts and color cameras on real hardware. If you try them, we'd love to hear how it goes at <a href="mailto:support@yjlab.io">support@yjlab.io</a>.</li>
@@ -419,17 +419,17 @@
         <div class="step">
           <span class="num">1</span>
           <h3>Find the Moon</h3>
-          <p>Connect the camera and start the preview. MoonGuide fits a circle to the lit edge of the Moon, so it also works on partial phases, down to about a 10 % crescent in testing.</p>
+          <p>Connect the camera. The preview starts and MoonGuide fits a circle to the lit edge of the Moon, so it also works on partial phases, down to about a 10 % crescent in testing.</p>
         </div>
         <div class="step">
           <span class="num">2</span>
           <h3>Calibrate</h3>
-          <p>One click moves the mount a little in each direction. MoonGuide learns how each ST-4 direction moves the image, including camera rotation.</p>
+          <p>Press Calibrate &amp; Guide. The mount moves a little in each direction and MoonGuide learns how each ST-4 direction moves the image, including camera rotation.</p>
         </div>
         <div class="step">
           <span class="num">3</span>
-          <h3>Set a target and guide</h3>
-          <p>Click where the Moon should stay and press Start Guiding. A live graph shows the remaining tracking error.</p>
+          <h3>Guide</h3>
+          <p>Guiding starts by itself after calibration and holds the Moon where it is. Click the preview to choose another position. A live graph shows the remaining tracking error.</p>
         </div>
       </div>
     </div>
@@ -458,7 +458,7 @@
         </div>
         <div class="tool">
           <h3>Bad-frame protection</h3>
-          <p>Ignores sudden jumps, clouds and stale frames. If the Moon is lost for too long, guiding stops on its own.</p>
+          <p>Ignores sudden jumps and stale frames. When a cloud hides the Moon, MoonGuide holds its position from the drift it measured, for up to 10 minutes (new in 1.0.1, tested in simulation so far). If the Moon stays lost, guiding stops on its own.</p>
         </div>
         <div class="tool">
           <h3>Session logs and replay</h3>
@@ -532,6 +532,16 @@
     <button class="rn-close" id="rn-close" type="button" aria-label="Close">&times;</button>
   </div>
   <div class="rn-body">
+    <article class="rn-version">
+      <h3>1.0.1</h3>
+      <ul>
+        <li><strong>Holds position through clouds.</strong> After about 2 minutes of guiding, MoonGuide knows how fast the Moon drifts. When a cloud hides the Moon it keeps cancelling that drift and returns to normal guiding when the Moon is visible again. It stops after 10 minutes without the Moon and can be turned off in Settings. New, and tested only in simulation so far: stay with the mount the first times you rely on it.</li>
+        <li><strong>Two clicks to guide.</strong> Connect also starts the preview and Moon detection. Start Guiding calibrates first when needed and uses the Moon's current position as the target. The separate steps are in the More menu.</li>
+        <li><strong>Guide scope instead of pixels.</strong> Enter the guide scope's aperture and focal ratio (default 30 mm f/5); MoonGuide works out the Moon's size from the camera's pixel size.</li>
+        <li><strong>Simpler Settings.</strong> Four values up front; the rest are under Advanced.</li>
+        <li><strong>About MoonGuide</strong> shows YJLAB and links to this page.</li>
+      </ul>
+    </article>
     <article class="rn-version">
       <h3>1.0</h3>
       <ul>
