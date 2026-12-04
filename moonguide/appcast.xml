@@ -3,25 +3,29 @@
     <channel>
         <title>MoonGuide</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Fri, 04 Dec 2026 21:42:26 +0900</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Added</h3>
+<ul>
+<li>Intel Macs (experimental). MoonGuide is now a universal app and also runs on Intel Macs with macOS 15. This has not been tested with a camera on a real Intel Mac yet; if you try it, please tell us how it goes at support@yjlab.io.</li>
+</ul>
+]]></description>
+            <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide-1.0.2.dmg" length="5684272" type="application/octet-stream" sparkle:edSignature="E7GGXm8J1MN0q3PGAXHch1GcZtq3MLhQf7YkyNSPBByjnq60+TGMQOFzax0JJiYWJ1HtPDjne13c1TupwPNcDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide3-2.delta" sparkle:deltaFrom="2" length="1140342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LDSOh0WDQzKpOZKxzO1uQoTZXVC5DOhRgVUSdpvPNpKx1qM840n2IPlVZyGfBGzeUdoMI0XtSFW6kyN/4Nw8BQ=="/>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide3-1.delta" sparkle:deltaFrom="1" length="1373182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8abtBn2EsnbKivTij8IHxSQxZU6exB/Vie87cfC+rIOts2DOVi48vRUCRtQoLHQwm9OE2Pgojb6oFCLIMnmzAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Fri, 04 Dec 2026 21:14:30 +0900</pubDate>
             <sparkle:version>2</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Added</h3>
-<ul>
-<li>Holding position while the Moon is hidden. After about 2 minutes of guiding, MoonGuide knows how fast the Moon drifts; when a cloud hides the Moon it keeps cancelling that drift and returns to normal guiding when the Moon is visible again. It stops after 10 minutes without the Moon (Settings ▸ When the Moon Is Hidden), and can be turned off there. This is new and has only been tested in simulation so far; stay with the mount the first times you rely on it.</li>
-<li>Simulation scenario "Passing clouds".</li>
-<li>About MoonGuide shows who makes the app and links to yjlab.io/moonguide.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li>A session now takes two clicks. Connect also starts the preview and Moon detection, and Start Guiding calibrates first when needed ("Calibrate &amp; Guide") and uses the Moon's current position as the target when none is set. Preview, detection, target and calibration remain available as separate steps in the More menu.</li>
-<li>The expected Moon size now comes from the guide scope's aperture and focal ratio (default 30 mm f/5) and the camera's pixel size and binning, instead of a radius range in pixels. A range that had been changed by hand is kept; it can still be set by hand under Advanced.</li>
-<li>Settings show the four values that matter for most setups; the rest are under Advanced.</li>
-</ul>
-]]></description>
             <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide-1.0.1.dmg" length="3629922" type="application/octet-stream" sparkle:edSignature="OXX8zcaH59ygV3uRkKiBd5+5nTxn89dSYVT4CbpuRSSEiuTjl8zwjeMV0CBa8PGF0ClwCYeUJbLJFYlpKTWyDQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide2-1.delta" sparkle:deltaFrom="1" length="231926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wiEYVqW7wsqB9AHiDohVTWitowIxK3BpPrCVUR8Ljo1C2VoKQ9MDICB4wTH8RN4Rz12Y04LEwnvUhvozMyhHCw=="/>
