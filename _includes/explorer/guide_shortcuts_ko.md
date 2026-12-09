@@ -4,7 +4,7 @@ Explorer for Mac은 Windows 탐색기에서 익숙한 단축키를 그대로 쓰
 
 기호: **⌘** Command · **⇧** Shift · **⌥** Option · **⌃** Control · **↩** Return · **⌫** Delete(Backspace) · **⌦** 앞으로 삭제(fn + Delete) · **⇥** Tab · **↑ ↓** 화살표 키
 
-**(Pro)** 표시가 있는 단축키는 [Explorer Pro](/explorer/guide/pro/)에서 사용할 수 있습니다.
+**(Pro)** 표시가 있는 단축키는 [Explorer Pro]({{ guide_base }}/pro/)에서 사용할 수 있습니다.
 
 ## 탐색
 
@@ -108,4 +108,4 @@ Explorer for Mac은 Windows 탐색기에서 익숙한 단축키를 그대로 쓰
 - **Delete**: **⌘⌫** 또는 **⌦**(노트북에서는 fn + Delete)를 사용하세요.
 - **F5(새로 고침)**: 폴더가 자동으로 갱신되므로 필요하지 않습니다. 오른쪽 클릭 메뉴에 **새로 고침**도 있습니다.
 
-함께 보기: [시작하기](/explorer/guide/getting-started/) · [자주 묻는 질문](/explorer/guide/faq/)
+함께 보기: [시작하기]({{ guide_base }}/getting-started/) · [자주 묻는 질문]({{ guide_base }}/faq/)

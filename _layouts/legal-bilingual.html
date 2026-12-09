@@ -4,9 +4,15 @@
 name, default YomiClaw), product_slug (URL + _includes dir, default yomiclaw),
 refund_link (true adds a Refund Policy footer link), default_lang ("ko" or "en",
 default ko: the language shown without a ?lang= parameter; the other one needs
-?lang=xx), robots (default all). {%- endcomment -%}
+?lang=xx), robots (default all), appstore (true: the Mac App Store edition's
+guide under /<slug>/guide/appstore/, whose pages link only to each other: no
+landing page, studio home, legal or refund links; includes test page.appstore
+and build guide links from guide_base). {%- endcomment -%}
 {%- assign product = page.product | default: "YomiClaw" -%}
 {%- assign slug = page.product_slug | default: "yomiclaw" -%}
+{%- assign guide_base = "/" | append: slug | append: "/guide" -%}
+{%- if page.appstore -%}{%- assign guide_base = guide_base | append: "/appstore" -%}{%- endif -%}
+{%- assign guide_home = guide_base | append: "/" -%}
 {%- if page.default_lang == "en" -%}
   {%- assign dl = "en" -%}{%- assign ol = "ko" -%}
   {%- assign dl_title = page.title_en -%}
@@ -137,13 +143,13 @@ default ko: the language shown without a ?lang= parameter; the other one needs
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="/"><span class="mark"></span>YJLAB</a>
+    <a class="brand" href="{% if page.appstore %}{{ guide_home }}{% else %}/{% endif %}"><span class="mark"></span>YJLAB</a>
     <div class="nav-right">
       <div class="lang-toggle" role="group" aria-label="Language">
         <a href="{% if dl == "ko" %}?{% else %}?lang=ko{% endif %}" data-set-lang="ko" aria-label="한국어">KO</a>
         <a href="{% if dl == "en" %}?{% else %}?lang=en{% endif %}" data-set-lang="en" aria-label="English">EN</a>
       </div>
-      <a class="back" href="/{{ slug }}/">← {{ product }}</a>
+      {% if page.appstore %}{% if page.url != guide_home %}<a class="back" href="{{ guide_home }}" data-lang-text-ko="← 사용 가이드" data-lang-text-en="← User Guide">{% if dl == "en" %}← User Guide{% else %}← 사용 가이드{% endif %}</a>{% endif %}{% else %}<a class="back" href="/{{ slug }}/">← {{ product }}</a>{% endif %}
     </div>
   </div>
 </header>
@@ -165,12 +171,12 @@ default ko: the language shown without a ?lang= parameter; the other one needs
 <footer>
   <div class="wrap foot">
     <span>© 2026 YJLAB</span>
-    <span>
+    {% if page.appstore %}<span><a href="mailto:support@yjlab.io">support@yjlab.io</a></span>{% else %}<span>
       <a href="/{{ slug }}/privacy/" data-lang-text-ko="개인정보처리방침" data-lang-text-en="Privacy Policy">{% if dl == "en" %}Privacy Policy{% else %}개인정보처리방침{% endif %}</a> ·
       <a href="/{{ slug }}/terms/" data-lang-text-ko="이용약관" data-lang-text-en="Terms of Service">{% if dl == "en" %}Terms of Service{% else %}이용약관{% endif %}</a> ·{% if page.refund_link %}
       <a href="/{{ slug }}/refund/" data-lang-text-ko="환불정책" data-lang-text-en="Refund Policy">{% if dl == "en" %}Refund Policy{% else %}환불정책{% endif %}</a> ·{% endif %}
       <a href="/">yjlab.io →</a>
-    </span>
+    </span>{% endif %}
   </div>
 </footer>
 

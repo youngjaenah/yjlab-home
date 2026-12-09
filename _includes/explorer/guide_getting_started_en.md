@@ -2,21 +2,36 @@
 
 Explorer for Mac brings the Windows 11 File Explorer layout to macOS: a folder tree on the left, tabs across the top, an editable address bar, and a Details view with sortable columns. This guide walks you through installing the app, finding your way around the window, and the tasks you'll do every day.
 
-Everything described here is free. For the full list of keys, see [Keyboard Shortcuts](/explorer/guide/shortcuts/?lang=en).
+Everything described here is free. For the full list of keys, see [Keyboard Shortcuts]({{ guide_base }}/shortcuts/?lang=en).
 
 ## 1. Install and first launch
 
 Explorer for Mac requires macOS 14 Sonoma or later and runs on both Apple Silicon and Intel Macs.
 
-1. Download the DMG from the [Explorer for Mac page](/explorer/?lang=en) and open it.
+{% if page.appstore %}1. Open the **App Store** on your Mac, search for **Explorer: File Manager**, and click **Get**.
+2. Open Explorer from Applications or Launchpad. The installed app is named **Explorer**.
+
+### Grant Access
+
+An App Store app can show your files only after you allow it. The first time you open Explorer, a small **Welcome to Explorer** window asks for that permission:
+
+1. Click **Continue**.
+2. A folder window opens on your startup disk (usually Macintosh HD). Leave the selection as it is and click **Grant Access**.
+3. The Explorer window opens. You only do this once; from then on, Explorer opens straight to your tabs.
+
+One grant of the startup disk covers your whole Mac: the internal disk, external drives, network shares, and a connected iPhone.
+
+- If you cancel, the welcome window says "Explorer can't show files without access." Click **Continue** to try again, or **Quit**.
+- If you choose a folder other than the startup disk, Explorer works inside that folder only. Places outside it show a short explanation and a **Grant Access to This Mac…** button. **File ▸ Grant Access to This Mac…** does the same: click **Continue**, then **Grant Access**.
+- If macOS can no longer use the saved permission, for example after you move to a new Mac, Explorer opens with **Explorer needs your permission again**. Click **Continue**, then **Grant Access**. Your settings and tabs are kept.{% else %}1. Download the DMG from the [Explorer for Mac page](/explorer/?lang=en) and open it.
 2. Drag the **Explorer** icon onto the **Applications** folder.
 3. Open Explorer from Applications or Launchpad.
 
-If you launch Explorer straight from the disk image, it offers to move itself into Applications. Accept the offer, because in-app updates can't work from a disk image.
+If you launch Explorer straight from the disk image, it offers to move itself into Applications. Accept the offer, because in-app updates can't work from a disk image.{% endif %}
 
 ### Folder access prompts
 
-Explorer has no setup wizard or permission dialog of its own. Your home folder and drives can be browsed right away. macOS protects some locations, though:
+{% if page.appstore %}Even after you grant access, macOS protects some locations with prompts of its own:{% else %}Explorer has no setup wizard or permission dialog of its own. Your home folder and drives can be browsed right away. macOS protects some locations, though:{% endif %}
 
 - The first time you open **Desktop**, **Documents**, or **Downloads**, or a network volume, macOS shows its own prompt asking whether Explorer may access it. Click **Allow**. macOS remembers your answer.
 - If you clicked **Don't Allow**, the folder shows a short explanation and an **Open Privacy Settings…** button instead of its contents. Turn Explorer back on in **System Settings ▸ Privacy & Security** and the folder lists normally again.
@@ -24,7 +39,7 @@ Explorer has no setup wizard or permission dialog of its own. Your home folder a
 
 ### Updates
 
-Choose **Explorer ▸ Check for Updates…** to update at any time. Automatic checks can be turned off in **Settings ▸ Updates**.
+{% if page.appstore %}Updates come through the App Store. Open the **App Store** and click **Updates** in its sidebar, or turn on **Automatic Updates** in **App Store ▸ Settings…** to get new versions without asking.{% else %}Choose **Explorer ▸ Check for Updates…** to update at any time. Automatic checks can be turned off in **Settings ▸ Updates**.{% endif %}
 
 ## 2. A tour of the window
 
@@ -172,8 +187,8 @@ The context menu also offers **Open With**, **Open in New Window**, **Duplicate*
   - **Folder Tree**: how the tree follows the folder you open.
   - **Locations**: show or hide iCloud Drive and each cloud storage location in the sidebar.
   - **Privacy**: typed-address history, and **Show recent files on Home**.
-  - **Updates**: automatic update checks.
-
+{% unless page.appstore %}  - **Updates**: automatic update checks.
+{% endunless %}
 ## 5. Differences from Windows Explorer
 
 | In Windows | In Explorer for Mac |
@@ -189,8 +204,9 @@ The context menu also offers **Open With**, **Open in New Window**, **Duplicate*
 
 ## 6. Going further
 
-Explorer Pro adds Dual-Pane View, Batch Rename, folder compare and sync, a disk usage analyzer, a duplicate finder, a filter bar, grouping, ZIP browsing, editing, and compression, 7z/RAR/tar browsing, What's Using This?, iPhone and iPad photo browsing, subfolder search, the Stash Shelf, tab sessions, the Properties window with SHA-256 checksums, cloud file status, Create Shortcut, item check boxes, and Copy Text in the preview pane. See [Explorer Pro](/explorer/guide/pro/?lang=en). Everything in this guide stays free.
+Explorer Pro adds Dual-Pane View, Batch Rename, folder compare and sync, a disk usage analyzer, a duplicate finder, a filter bar, grouping, ZIP browsing, editing, and compression, 7z/RAR/tar browsing,{% unless page.appstore %} What's Using This?,{% endunless %} iPhone and iPad photo browsing, subfolder search, the Stash Shelf, tab sessions, the Properties window with SHA-256 checksums, cloud file status, Create Shortcut, item check boxes, and Copy Text in the preview pane. See [Explorer Pro]({{ guide_base }}/pro/?lang=en). Everything in this guide stays free.
 
-- [Keyboard Shortcuts](/explorer/guide/shortcuts/?lang=en)
-- [FAQ](/explorer/guide/faq/?lang=en)
-- [License](/explorer/guide/license/?lang=en)
+- [Keyboard Shortcuts]({{ guide_base }}/shortcuts/?lang=en)
+- [FAQ]({{ guide_base }}/faq/?lang=en)
+{% unless page.appstore %}- [License]({{ guide_base }}/license/?lang=en)
+{% endunless %}

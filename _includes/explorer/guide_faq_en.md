@@ -10,9 +10,9 @@ No. Explorer is a separate file manager that runs **alongside** Finder. It doesn
 
 ### What's the difference between the free version and Pro?
 
-The free version is a complete file manager: folder tree, tabs, Favorites, Details view, copy/move/rename, undo, Trash restore, network drives, and more. Everything that has been free stays free, with no time limits and no upgrade pop-ups.
+The free version is a complete file manager: folder tree, tabs, Favorites, Details view, copy/move/rename, undo, Trash restore, network drives, and more. Everything that has been free stays free, with no time limits and {% if page.appstore %}no reminders to upgrade{% else %}no upgrade pop-ups{% endif %}.
 
-Pro is a one-time upgrade that adds advanced tools such as batch rename, folder compare & sync, a disk usage analyzer, dual-pane view, ZIP browsing, editing, and compression, browsing of 7z, RAR, and tar archives, finding which app is using a file, and browsing and copying the photos on an iPhone or iPad. See [Explorer Pro](/explorer/guide/pro/) for details.
+{% if page.appstore %}Pro is a one-time purchase, made in the app through the App Store, that adds advanced tools such as batch rename, folder compare & sync, a disk usage analyzer, dual-pane view, ZIP browsing, editing, and compression, browsing of 7z, RAR, and tar archives, and browsing and copying the photos on an iPhone or iPad. You can try every Pro feature free for 15 days first. See [Explorer Pro]({{ guide_base }}/pro/) for details.{% else %}Pro is a one-time upgrade that adds advanced tools such as batch rename, folder compare & sync, a disk usage analyzer, dual-pane view, ZIP browsing, editing, and compression, browsing of 7z, RAR, and tar archives, finding which app is using a file, and browsing and copying the photos on an iPhone or iPad. See [Explorer Pro]({{ guide_base }}/pro/) for details.{% endif %}
 
 ### Which Macs does it run on?
 
@@ -20,11 +20,15 @@ Explorer requires **macOS 14 Sonoma or later** and runs on both Apple silicon an
 
 ### How do I install it?
 
-1. Open the DMG file you downloaded.
+{% if page.appstore %}1. Open the **App Store** on your Mac and search for **Explorer: File Manager**.
+2. Click **Get**.
+3. Launch Explorer from your Applications folder, click **Continue** in the welcome window, then click **Grant Access**.
+
+For the first launch and a tour of the app, see [Getting Started]({{ guide_base }}/getting-started/).{% else %}1. Open the DMG file you downloaded.
 2. Drag the **Explorer** icon onto the **Applications** folder.
 3. Launch Explorer from your Applications folder.
 
-If you launch it straight from the DMG window, updates can't work there, so Explorer offers to move itself. Click **Move to Applications Folder** and it moves itself and relaunches. For a first tour of the app, see [Getting Started](/explorer/guide/getting-started/).
+If you launch it straight from the DMG window, updates can't work there, so Explorer offers to move itself. Click **Move to Applications Folder** and it moves itself and relaunches. For a first tour of the app, see [Getting Started]({{ guide_base }}/getting-started/).{% endif %}
 
 ### Some keys behave differently than on Windows.
 
@@ -34,11 +38,23 @@ A few things differ because of the Mac keyboard and macOS conventions:
 - **Rename** is **⌘R**. On most Macs, F2 controls screen brightness.
 - **Return (Enter)** opens the selected item.
 
-See [Keyboard Shortcuts](/explorer/guide/shortcuts/) for the full list.
+See [Keyboard Shortcuts]({{ guide_base }}/shortcuts/) for the full list.
 
 ## Permissions
 
-### Why does macOS ask for access to my Desktop, Documents, and Downloads?
+{% if page.appstore %}### Why does Explorer ask me to click Grant Access?
+
+An App Store app can show your files only after you allow it in a macOS folder window. On first launch, click **Continue** in the **Welcome to Explorer** window, then click **Grant Access** without changing the selected disk. That one grant of the startup disk lets Explorer browse your whole Mac, and it's remembered, so later launches don't ask. Explorer never asks for access any other way.
+
+### Explorer only shows one folder. How do I let it browse the whole Mac?
+
+You picked a folder other than the startup disk in the Grant Access window, so Explorer works inside that folder only. Choose **File ▸ Grant Access to This Mac…** (or click the **Grant Access to This Mac…** button shown in a place Explorer can't open), click **Continue**, then click **Grant Access** with the startup disk selected. If you cancel, the access you already have is kept.
+
+### Explorer says it needs my permission again.
+
+macOS can no longer use the saved permission. This can happen after you move to a new Mac or rename the disk. Click **Continue**, then **Grant Access**. Your settings, Favorites, and tabs are kept.
+
+{% endif %}### Why does macOS ask for access to my Desktop, Documents, and Downloads?
 
 To protect your privacy, macOS asks you before any app opens folders such as Desktop, Documents, and Downloads for the first time. The prompt comes from macOS, not from Explorer. Click **Allow** to see the files in that folder. macOS asks only once per folder.
 
@@ -66,7 +82,7 @@ By default, `~/Library` and the Trash aren't measured, so macOS doesn't keep sho
 
 ### Does Explorer ask for an administrator password or bypass system protections?
 
-No. Explorer never asks for administrator (root) privileges and never bypasses macOS privacy protections (TCC) or System Integrity Protection. It's distributed directly rather than through the App Store, so it isn't sandboxed, but it can only reach what you've allowed in macOS privacy settings. The app is notarized by Apple.
+{% if page.appstore %}No. Explorer never asks for administrator (root) privileges and never bypasses macOS privacy protections (TCC) or System Integrity Protection. The App Store edition runs in the macOS App Sandbox, so it can only reach what you allowed with **Grant Access** and in macOS privacy settings.{% else %}No. Explorer never asks for administrator (root) privileges and never bypasses macOS privacy protections (TCC) or System Integrity Protection. It's distributed directly rather than through the App Store, so it isn't sandboxed, but it can only reach what you've allowed in macOS privacy settings. The app is notarized by Apple.{% endif %}
 
 ### macOS says Explorer wants to access files on a network volume.
 
@@ -165,17 +181,17 @@ To help you choose, the dialog shows the incoming item and the existing one side
 
 ### How does Explorer handle ZIP files?
 
-In the free version, double-clicking a ZIP file opens it with the macOS default app (such as Archive Utility). With Pro, you can open a ZIP like a folder without extracting it, preview what's inside, and copy files out. You can also add, delete, and rename files inside it; each change saves a new ZIP and moves the previous one to the Trash, so ⌘Z brings it back (see [Edit a ZIP](/explorer/guide/pro/?lang=en)). You can also compress a selection with **File ▸ Compress to ZIP**, or add an AES-256 password with **Compress with Password…**. Password-protected ZIPs can be opened with apps that support AES encryption, such as Keka or 7-Zip. Pro also opens 7z, RAR, and tar archives (including .tar.gz) the same way, read-only (see [Browse Archives](/explorer/guide/pro/?lang=en)). <!-- TODO 확인: macOS 아카이브 유틸리티 / Windows 11 기본 탐색기에서 AES-256 ZIP 해제 가능 여부 -->
+In the free version, double-clicking a ZIP file opens it with the macOS default app (such as Archive Utility). With Pro, you can open a ZIP like a folder without extracting it, preview what's inside, and copy files out. You can also add, delete, and rename files inside it; each change saves a new ZIP and moves the previous one to the Trash, so ⌘Z brings it back (see [Edit a ZIP]({{ guide_base }}/pro/?lang=en)). You can also compress a selection with **File ▸ Compress to ZIP**, or add an AES-256 password with **Compress with Password…**. Password-protected ZIPs can be opened with apps that support AES encryption, such as Keka or 7-Zip. Pro also opens 7z, RAR, and tar archives (including .tar.gz) the same way, read-only (see [Browse Archives]({{ guide_base }}/pro/?lang=en)). <!-- TODO 확인: macOS 아카이브 유틸리티 / Windows 11 기본 탐색기에서 AES-256 ZIP 해제 가능 여부 -->
 
 ### A drive won't eject because it's "in use".
 
-An app still has a file on the drive open: often a video or PDF that's still open, or a Terminal window sitting in a folder on the drive. Close that app, or close the file in it, and eject again. macOS doesn't say which app it is. With Pro, click **What's Using This?** in the message to see the apps holding the drive, quit them there, and click **Try Again** (see [What's Using This?](/explorer/guide/pro/?lang=en)).
+{% if page.appstore %}An app still has a file on the drive open: often a video or PDF that's still open, or a Terminal window sitting in a folder on the drive. Close that app, or close the file in it, and eject again. macOS doesn't say which app it is. With Pro, click **What's Using This?** in the message to see the apps Explorer could find using the drive, quit them yourself, and click **Try Again**. The list may be incomplete (see [What's Using This?]({{ guide_base }}/pro/?lang=en)).{% else %}An app still has a file on the drive open: often a video or PDF that's still open, or a Terminal window sitting in a folder on the drive. Close that app, or close the file in it, and eject again. macOS doesn't say which app it is. With Pro, click **What's Using This?** in the message to see the apps holding the drive, quit them there, and click **Try Again** (see [What's Using This?]({{ guide_base }}/pro/?lang=en)).{% endif %}
 
 ## iPhone & iPad (Pro)
 
 ### My iPhone doesn't appear in the sidebar.
 
-Connect it with a cable (Wi-Fi connections aren't shown), unlock it, and tap **Trust** if the phone asks. If it says "Locked", unlock the phone and the photos appear. Browsing the phone needs Pro; without it, the phone shows a **PRO** badge. It's fine if Photos or Image Capture opens at the same time. See [iPhone and iPad Photos](/explorer/guide/pro/?lang=en).
+Connect it with a cable (Wi-Fi connections aren't shown), unlock it, and tap **Trust** if the phone asks. If it says "Locked", unlock the phone and the photos appear. Browsing the phone needs Pro; without it, the phone shows a **PRO** badge. It's fine if Photos or Image Capture opens at the same time. See [iPhone and iPad Photos]({{ guide_base }}/pro/?lang=en).
 
 ### Can I copy photos from my Mac to my iPhone?
 
@@ -187,7 +203,7 @@ No. Photos deleted over the cable don't go to the phone's "Recently Deleted" alb
 
 ### Can I see documents from the iPhone "Files" app?
 
-Over the cable, only the camera roll is available (see [iPhone and iPad Photos](/explorer/guide/pro/?lang=en)). Apple doesn't let other apps read the iPhone "Files" app's storage that way. Instead, save the documents to **iCloud Drive** in the Files app. They appear in Explorer's sidebar under **Locations ▸ iCloud Drive** (free), and the Mac keeps them in sync.
+Over the cable, only the camera roll is available (see [iPhone and iPad Photos]({{ guide_base }}/pro/?lang=en)). Apple doesn't let other apps read the iPhone "Files" app's storage that way. Instead, save the documents to **iCloud Drive** in the Files app. They appear in Explorer's sidebar under **Locations ▸ iCloud Drive** (free), and the Mac keeps them in sync.
 
 ### Some photos on my iPhone are missing from the list.
 
@@ -197,40 +213,66 @@ Photos kept only in iCloud (with "Optimize iPhone Storage" on) aren't stored on 
 
 ### How do I update to a new version?
 
-Choose **Explorer ▸ Check for Updates…**. If a newer version is available, Explorer downloads it, verifies its signature, replaces itself, and relaunches. No need to download it again from the website.
+{% if page.appstore %}Updates come through the App Store. Open the **App Store** and click **Updates** in its sidebar, then click **Update** next to Explorer. To get new versions without asking, turn on **Automatic Updates** in **App Store ▸ Settings…**. Explorer has no update command or update setting of its own.
+
+### An update won't install.
+
+Quit Explorer and try again in the App Store. If it still doesn't work, check that you're signed in to the App Store with the Apple Account you used to get Explorer.{% else %}Choose **Explorer ▸ Check for Updates…**. If a newer version is available, Explorer downloads it, verifies its signature, replaces itself, and relaunches. No need to download it again from the website.
 
 To turn automatic checking on or off, go to **Explorer ▸ Settings…** and, under **Updates**, use **Check for updates automatically**. Even with automatic checking on, an update is downloaded only after you agree to install it, and it never interrupts a copy or move in progress.
 
 ### An update won't install.
 
-Updates can't be installed while the app is running straight from the DMG window. Click **Move to Applications Folder** when prompted, or quit the app, move it into your **Applications** folder, and launch it from there. If that still doesn't work, download the latest DMG from the [website](/explorer/?lang=en) and install over the old copy; your settings are kept.
+Updates can't be installed while the app is running straight from the DMG window. Click **Move to Applications Folder** when prompted, or quit the app, move it into your **Applications** folder, and launch it from there. If that still doesn't work, download the latest DMG from the [website](/explorer/?lang=en) and install over the old copy; your settings are kept.{% endif %}
 
-## License & purchase
+{% if page.appstore %}## Explorer Pro
+
+### How do I try Pro for free?
+
+Open **Explorer ▸ Settings…** and, under **Explorer Pro**, click **Start 15-Day Free Trial**. The App Store asks you to confirm; nothing is charged. Every Pro feature is unlocked for 15 days from that moment, and **Status** shows **Trial — N days left**. Explorer also offers the trial once, the first time its window opens, and in the notice that appears when you choose a Pro feature. The trial can be used once per Apple Account.
+
+### What happens when the trial ends?
+
+Explorer goes back to the free version, which never expires. Nothing is charged, no reminders appear, and every free feature keeps working. A Pro window that's open stays usable until you close it. See [Explorer Pro]({{ guide_base }}/pro/?lang=en).
+
+### How do I buy Pro?
+
+Open **Explorer ▸ Settings…** and, under **Explorer Pro**, click **Buy Explorer Pro**. The button shows the price in your currency, and the App Store asks you to confirm. It's a one-time purchase. Pro unlocks right away, with no restart, and stays unlocked when you're offline. **Help ▸ Upgrade to Explorer Pro…** opens the same settings.
+
+### I bought Pro. How do I unlock it on another Mac or after reinstalling?
+
+Sign in to the App Store with the same Apple Account, open **Explorer ▸ Settings…**, and under **Explorer Pro** click **Restore Purchase**. You don't pay again. If Explorer says "No purchase was found for this Apple Account.", check which Apple Account the App Store is signed in to.
+
+### Status says "Waiting for approval…".
+
+The purchase needs approval, for example with Ask to Buy in Family Sharing. Explorer Pro unlocks as soon as it's approved; you don't need to restart the app.{% else %}## License & purchase
 
 ### Where do I enter my Pro license?
 
-Open **Explorer ▸ Settings…** and, under **Explorer Pro**, click **Import License…** to choose your license file, or paste your license into the field. Your license is verified offline on your Mac; Explorer never contacts a server. For moving to a new Mac, reinstalling, and more, see [License](/explorer/guide/license/).
+Open **Explorer ▸ Settings…** and, under **Explorer Pro**, click **Import License…** to choose your license file, or paste your license into the field. Your license is verified offline on your Mac; Explorer never contacts a server. For moving to a new Mac, reinstalling, and more, see [License]({{ guide_base }}/license/).
 
 ### Can I get a refund?
 
-Within 14 days of purchase, we give a full refund, no questions asked. See the [Refund Policy](/explorer/refund/?lang=en) for details.
+Within 14 days of purchase, we give a full refund, no questions asked. See the [Refund Policy](/explorer/refund/?lang=en) for details.{% endif %}
 
 ## Uninstalling & privacy
 
 ### How do I uninstall Explorer completely?
 
 1. Quit Explorer.
-2. Drag **Explorer** from the **Applications** folder to the Trash.
+{% if page.appstore %}2. Drag **Explorer** from the **Applications** folder to the Trash.
+
+Your Pro purchase stays with your Apple Account. If you install Explorer again, click **Restore Purchase** under **Explorer Pro** in Settings. You can remove Explorer's permission entries in **System Settings ▸ Privacy & Security**.{% else %}2. Drag **Explorer** from the **Applications** folder to the Trash.
 3. To remove settings and saved data as well, delete these too:
    - `~/Library/Preferences/io.yjlab.Explorer.plist` (view, tab, Favorites, and other settings)
    - `~/Library/Application Support/io.yjlab.Explorer/` (remembered network shares, Trash origin records, and your Pro license)
    - `~/Library/Caches/io.yjlab.Explorer/` (if present)
 
-This also deletes your Pro license file, so keep the license you received at purchase if you plan to reinstall later. You can remove Explorer's permission entries in **System Settings ▸ Privacy & Security**.
+This also deletes your Pro license file, so keep the license you received at purchase if you plan to reinstall later. You can remove Explorer's permission entries in **System Settings ▸ Privacy & Security**.{% endif %}
 
 ### Does Explorer collect my files or usage data?
 
-No. Explorer has no analytics or tracking (no telemetry) and needs no account. File names, paths, and usage data never leave your Mac. The only time the app goes online is to check for updates, and you can turn that off in Settings. To manage the paths you've typed into the address bar, open **Settings…** and, under **Privacy**, turn off **Remember typed addresses** or click **Clear Typed History**. See the [Privacy Policy](/explorer/privacy/?lang=en) for details.
+{% if page.appstore %}No. Explorer has no analytics or tracking (no telemetry) and needs no account of ours. File names, paths, and usage data never leave your Mac. The free trial, the purchase, and Restore Purchase go through Apple's App Store with your Apple Account, and no server of ours is involved. To manage the paths you've typed into the address bar, open **Settings…** and, under **Privacy**, turn off **Remember typed addresses** or click **Clear Typed History**.{% else %}No. Explorer has no analytics or tracking (no telemetry) and needs no account. File names, paths, and usage data never leave your Mac. The only time the app goes online is to check for updates, and you can turn that off in Settings. To manage the paths you've typed into the address bar, open **Settings…** and, under **Privacy**, turn off **Remember typed addresses** or click **Clear Typed History**. See the [Privacy Policy](/explorer/privacy/?lang=en) for details.{% endif %}
 
 ## Contact
 

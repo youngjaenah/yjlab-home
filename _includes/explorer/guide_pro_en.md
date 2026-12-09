@@ -1,13 +1,31 @@
 # Using Explorer Pro
 
-This guide walks through each feature included in Explorer Pro. If you haven't activated Pro yet, follow the [License Guide](/explorer/guide/license/?lang=en) first. Menu and button names below match the labels shown in the app.
+This guide walks through each feature included in Explorer Pro. {% if page.appstore %}If Pro isn't unlocked yet, start with **Trying and buying Explorer Pro** below.{% else %}If you haven't activated Pro yet, follow the [License Guide]({{ guide_base }}/license/?lang=en) first.{% endif %} Menu and button names below match the labels shown in the app.
 
-## How Pro features appear
+{% if page.appstore %}## Trying and buying Explorer Pro
 
-- Without a license, Pro items in the menu bar carry a **PRO** badge. Choosing one opens a short notice with **Upgrade to Pro…**, **Import License…**, and **Cancel**. Nothing else happens.
+The free version never expires. Pro is unlocked by a 15-day free trial or by a one-time purchase, both made in the app through the App Store.
+
+**Where to find it**: **Explorer ▸ Settings…**, under **Explorer Pro**. **Help ▸ Upgrade to Explorer Pro…** opens the same place. **Status** reads **Free**, **Trial — N days left**, or **Pro**.
+
+1. To try Pro, click **Start 15-Day Free Trial** and confirm in the App Store window. Nothing is charged. Every Pro feature is unlocked for 15 days from that moment.
+2. To buy Pro, click **Buy Explorer Pro**. The button shows the price in your currency, and the App Store asks you to confirm before anything is charged.
+3. On another Mac, or after reinstalling, click **Restore Purchase** while signed in to the App Store with the same Apple Account. You don't pay again.
+
+- The first time the Explorer window opens, it offers the trial once (**Try Explorer Pro free for 15 days**). Click **Start 15-Day Free Trial**, or **Not Now** to decide later. It doesn't ask again.
+- The trial can be used once per Apple Account. Reinstalling the app doesn't start a new one.
+- A purchase stays unlocked without an internet connection.
+- If a purchase needs approval, **Status** reads **Waiting for approval…**, and Pro unlocks as soon as it's approved.
+- If nothing can be restored, Explorer says "No purchase was found for this Apple Account."
+
+{% endif %}## How Pro features appear
+
+{% if page.appstore %}- Without Pro, Pro items in the menu bar carry a **PRO** badge. Choosing one opens a short notice with **Start 15-Day Free Trial** (while the trial is unused), **Buy Explorer Pro…**, **Restore Purchase**, and **Cancel**. Nothing else happens.
+- Right-click (context) menus don't show Pro items at all until Pro is unlocked. After you start the trial or buy Pro, they appear the next time you open the menu.
+- A trial or purchase takes effect immediately. You don't need to restart the app.{% else %}- Without a license, Pro items in the menu bar carry a **PRO** badge. Choosing one opens a short notice with **Upgrade to Pro…**, **Import License…**, and **Cancel**. Nothing else happens.
 - Right-click (context) menus don't show Pro items at all until you're licensed. After you activate Pro, they appear the next time you open the menu.
-- A license takes effect immediately. You don't need to restart the app.
-- Free features work the same whether or not you have Pro. For those, see the [FAQ](/explorer/guide/faq/?lang=en) and [Keyboard Shortcuts](/explorer/guide/shortcuts/?lang=en).
+- A license takes effect immediately. You don't need to restart the app.{% endif %}
+- Free features work the same whether or not you have Pro. For those, see the [FAQ]({{ guide_base }}/faq/?lang=en) and [Keyboard Shortcuts]({{ guide_base }}/shortcuts/?lang=en).
 
 ## Dual-Pane View
 
@@ -24,7 +42,7 @@ Open two folders side by side in one tab, then copy or move files from one side 
 - Each pane has its own location, sort order, and view mode.
 - Copying or moving to the other pane works like any other copy: you get the progress window, the name-conflict prompt, and Undo. One ⌘Z undoes the whole operation.
 - Split tabs are saved per tab and come back after you restart the app.
-- Going back to a single pane always works, even without a license.
+- {% if page.appstore %}Going back to a single pane always works, even without Pro.{% else %}Going back to a single pane always works, even without a license.{% endif %}
 
 ## Batch Rename
 
@@ -248,7 +266,19 @@ Save the current window's tabs under a name, then reopen them later in a new win
 
 ## What's Using This?
 
-See which of your apps is holding a file, folder, or drive open, and close it, like PowerToys File Locksmith on Windows.
+{% if page.appstore %}When a drive won't eject, see which of your apps Explorer can find using it.
+
+**How to open it**: when a drive won't eject, click **What's Using This?** in the message
+
+1. The window lists the apps and processes found using the drive.
+2. Quit the app yourself, or close the file in it. The window has no Quit buttons, because an App Store app isn't allowed to quit other apps.
+3. Click **Try Again** to eject again. The window closes once it works.
+
+- The list may be incomplete. Apps that only have a file open can't be seen here; listed are apps working inside the drive and apps that have loaded a file from it. An empty list doesn't mean nothing is using the drive.
+- Only your own apps are shown. System services, other users, or other computers on a network may also be using the drive, and the window says so. Explorer never asks for an administrator password.
+- Click **Refresh** to look again.
+- This is offered for drives that won't eject only. There's no menu command for files and folders.
+- Without Pro, the message offers **Try Again** and **Cancel** as before.{% else %}See which of your apps is holding a file, folder, or drive open, and close it, like PowerToys File Locksmith on Windows.
 
 **How to open it**: when a drive won't eject or a file is "in use", click **What's Using This?** in the message. Or right-click a file, folder, or drive in the sidebar ▸ **What's Using This?**, or choose **Tools ▸ What's Using This?**
 
@@ -261,7 +291,7 @@ See which of your apps is holding a file, folder, or drive open, and close it, l
 - If Explorer itself is listed (for example, a PDF shown in the preview pane, or a drive you're browsing), click **Stop Using in Explorer**.
 - Command-line processes, such as a Terminal shell sitting in the folder, can only be force-quit.
 - Click **Refresh** to look again.
-- Without Pro, "in use" messages work as before. **Tools ▸ What's Using This?** shows a **PRO** badge.
+- Without Pro, "in use" messages work as before. **Tools ▸ What's Using This?** shows a **PRO** badge.{% endif %}
 
 ## iPhone and iPad Photos
 
@@ -365,6 +395,8 @@ Copy the whole contents of a text file to the clipboard without opening it.
 - RTF files larger than 10 MB are shown through Quick Look, without the copy button or **Show Source**.
 - To copy only part of the text, select it in the preview and press ⌘C.
 
-## If your license is removed
+{% if page.appstore %}## When the trial ends
 
-If you remove your license, for example after a refund, your saved searches, tab sessions, and Stash Shelf items stay on this Mac. They come back if you activate a license again. Free features keep working normally. For other questions, see the [FAQ](/explorer/guide/faq/?lang=en) or email support@yjlab.io.
+When the 15 days are over, Pro features lock again at their next use and Explorer continues as the free version. Nothing is charged and no reminders appear. A Pro window that's open stays usable until you close it, and an operation in progress finishes. Your saved searches, tab sessions, and Stash Shelf items stay on this Mac and come back when you buy Pro. Free features keep working normally. For other questions, see the [FAQ]({{ guide_base }}/faq/?lang=en) or email support@yjlab.io.{% else %}## If your license is removed
+
+If you remove your license, for example after a refund, your saved searches, tab sessions, and Stash Shelf items stay on this Mac. They come back if you activate a license again. Free features keep working normally. For other questions, see the [FAQ]({{ guide_base }}/faq/?lang=en) or email support@yjlab.io.{% endif %}

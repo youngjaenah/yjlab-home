@@ -4,7 +4,7 @@ Explorer for Mac keeps the Windows Explorer shortcuts you already know, with **�
 
 Symbols: **⌘** Command · **⇧** Shift · **⌥** Option · **⌃** Control · **↩** Return · **⌫** Delete (Backspace) · **⌦** Forward Delete (fn + Delete) · **⇥** Tab · **↑ ↓** arrow keys
 
-Shortcuts marked **(Pro)** require [Explorer Pro](/explorer/guide/pro/?lang=en).
+Shortcuts marked **(Pro)** require [Explorer Pro]({{ guide_base }}/pro/?lang=en).
 
 ## Navigation
 
@@ -108,4 +108,4 @@ Shortcuts marked **(Pro)** require [Explorer Pro](/explorer/guide/pro/?lang=en).
 - **Delete**: use **⌘⌫**, or **⌦** (fn + Delete on laptops).
 - **F5 (refresh)**: not needed, because folders update automatically. **Refresh** is in the right-click menu.
 
-See also: [Getting Started](/explorer/guide/getting-started/?lang=en) · [FAQ](/explorer/guide/faq/?lang=en)
+See also: [Getting Started]({{ guide_base }}/getting-started/?lang=en) · [FAQ]({{ guide_base }}/faq/?lang=en)
