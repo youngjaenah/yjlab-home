@@ -12,9 +12,9 @@ This policy is for the Mac App Store edition of Explorer for Mac (**Explorer: Fi
 
 {% endif %}나영재 (Youngjae Nah), doing business as YJLAB (the "Operator") provides the macOS app **Explorer for Mac** (the "App") and its paid upgrade **Explorer Pro** ("Pro"), and processes personal information in accordance with the Personal Information Protection Act of the Republic of Korea and other applicable laws.
 
-{% if page.appstore %}> **Summary** — The App collects no data. There is no account, no analytics, and no advertising, and nothing about you or your files is sent to the Operator. Purchases are made through Apple's App Store and processed by Apple. The App connects only to servers you add yourself, and only when you open them.
+{% if page.appstore %}> **Summary** — The App collects no data. There is no account, no analytics, and no advertising, and nothing about you or your files is sent to the Operator. Purchases are made through Apple's App Store and processed by Apple. The App connects only to servers you add yourself, and only when you open them. Network shares such as a NAS are reached through macOS when you open them.
 
-{% else %}> **Summary** — The App does not collect your files, folders, or usage history, and contains no analytics or tracking (telemetry). The only time the App goes online by itself is to check for updates; it connects to a server only when you add and open one (section 2). Minimal information is processed only when you buy Pro and get your license, through our payment provider.
+{% else %}> **Summary** — The App does not collect your files, folders, or usage history, and contains no analytics or tracking (telemetry). The only time the App goes online by itself is to check for updates; it connects to a server only when you add and open one (section 2). Network shares such as a NAS are reached through macOS when you open them. Minimal information is processed only when you buy Pro and get your license, through our payment provider.
 
 {% endif %}## 1. Information handled by the App
 
