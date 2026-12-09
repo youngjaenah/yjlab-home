@@ -3,21 +3,80 @@
     <channel>
         <title>Explorer</title>
         <item>
+            <title>1.7.0</title>
+            <pubDate>Thu, 10 Dec 2026 03:17:43 +0900</pubDate>
+            <sparkle:version>59</sparkle:version>
+            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Added</h3>
+<ul>
+<li><b>Connect to Server… (Pro):</b> <b>File ▸ Connect to Server…</b> (<b>⌘K</b>) opens a server in a tab, like any folder. Four types: <b>SFTP</b>, <b>FTP</b>, <b>WebDAV</b> and <b>S3-compatible storage</b>.</li>
+<li><b>SFTP:</b> sign in with a password or with an Ed25519 or ECDSA key file, with or without a passphrase. RSA keys aren't supported.</li>
+<li><b>FTP:</b> without encryption (the sheet warns you first), with explicit or implicit TLS, or anonymous.</li>
+<li><b>WebDAV:</b> over https. Plain http works only with a server on your local network.</li>
+<li><b>S3-compatible storage:</b> presets for Amazon S3, Backblaze B2, Cloudflare R2, Wasabi and MinIO, or type any other endpoint.</li>
+<li><b>In the sidebar:</b> tick <b>Remember this server</b> and it stays in the <b>Network</b> group with its folder tree. Its password is kept in the macOS Keychain and nowhere else. Explorer never connects by itself, only when you click the server.</li>
+<li><b>Work as usual:</b> sort, filter and search the folder; upload and download with copy and paste or drag and drop; rename, make folders, delete. Dual-pane view takes a server on either side, and files copy or move between two servers (through this Mac) or within one.</li>
+<li><b>Open files:</b> Open, Open With, Quick Look and the preview pane work on a temporary copy. If you change and save it, Explorer asks <b>Upload</b> or <b>Discard Changes</b>. It never uploads on its own.</li>
+<li><b>Server identity:</b> an SFTP server's key is shown the first time and remembered; if it changes later, the connection stops. A certificate the Mac doesn't trust is shown, and you can trust it for that one server.</li>
+<li><b>Deleting on a server is permanent</b> and asks first. Changes made on a server can't be undone with Undo.</li>
+<li><b>When something fails:</b> the items that didn't make it can be tried again, and a lost connection leaves the tab where it was with <b>Try Again</b>.</li>
+<li><b>One limit:</b> an FTP server that requires TLS session reuse refuses uploads over TLS, and Explorer says so. Browsing, downloading, renaming and deleting work there, and uploads over FTP with TLS work on other servers.</li>
+<li><b>What was tested:</b> SFTP, WebDAV and FTP against a QNAP NAS, and S3 against Amazon S3. The Backblaze B2, Cloudflare R2, Wasabi and MinIO presets follow those services' documentation but haven't been tried against the services themselves.</li>
+<li>Explorer doesn't sync folders, doesn't connect in the background, and doesn't sign in to Dropbox, Google Drive or OneDrive. Those stay in the sidebar's Cloud group as before.</li>
+</ul>
+<ul>
+<li><b>Android phones and tablets over USB (Pro):</b> plug in the phone, unlock it and choose <b>File transfer</b> in its USB notification. It appears in the sidebar under <b>This Mac</b>, with its storages (internal storage, SD card) and their free space. Once opened, it shows under the name you gave the phone (such as "My S26"), and from then on under that name as soon as it is plugged in.</li>
+<li><b>Browse</b> every folder like a folder of the Mac: details, list and icon views, sort, filter, tabs, the dual-pane view, the folder tree.</li>
+<li><b>Copy both ways</b> with copy and paste, drag and drop (also to Finder and the desktop) or the dual-pane commands, with the usual progress, replace/skip/keep-both and Try Again. Files over 4 GB work where the storage can hold them.</li>
+<li><b>Organise:</b> New Folder, rename, delete. Deleting asks first and says plainly that a phone has no Trash.</li>
+<li><b>Open, Quick Look and preview</b> work on a temporary copy; after an edit Explorer asks <b>Upload</b> or <b>Discard Changes</b>.</li>
+<li><b>Phone ↔ server:</b> copy between the phone and a server (or two phones) through this Mac.</li>
+<li>A locked phone says so in the sidebar and opens by itself once unlocked. Empty (0-byte) files can't be copied to a phone and are reported.</li>
+</ul>
+<ul>
+<li><b>Drive Health (Pro, website edition):</b> right-click a drive ▸ <b>Drive</b> Health…<b> (or Tools ▸ Drive Health…) shows the SSD's status (Good /</b> Caution / Bad), remaining life, data written, power-on time and temperature, with plain warnings only when something is wrong — the essentials of CrystalDiskInfo. Properties of a drive shows a Health line. Read only when asked. USB drives usually can't report their health; the App Store edition does not include this feature.</li>
+<li><b>New Window (⌘N)</b> in the File menu, as Ctrl+N in Windows Explorer: it opens the folder you are looking at in a new window, also while a copy is running in the current one.</li>
+<li>Explorer is also coming to the <b>Mac App Store</b> as "Explorer: File Manager". It is a separate edition: Pro is an in-app purchase there, and a license bought on yjlab.io applies to the website download only.</li>
+<li>Gallery: <b>Open File Location</b> in the right-click menu, and <b>Delete</b> moves the selected photos to the Trash.</li>
+<li>Home: <b>Show More</b> lists 20 more recent files at a time.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>The sidebar's <b>Locations</b> are split into three groups: <b>This Mac</b> (your home folder, disks and connected devices), <b>Cloud</b> (iCloud Drive, Google Drive, OneDrive, Dropbox) and <b>Network</b> (NAS and other shares). A group with nothing in it is not shown.</li>
+<li>The file list keeps a strip of blank space at its right edge, as in Windows Explorer: click it to deselect, right-click it for the folder's menu.</li>
+<li>Dragging a column divider in the Details view moves only that boundary. The Name column takes whatever room is left.</li>
+<li><b>Get Info</b> is now called <b>Properties</b>.</li>
+<li>A file's right-click menu no longer offers <b>Paste</b>; it read as "overwrite this file". ⌘V and the folder's menu still paste.</li>
+<li>Home and Gallery hide the address row, which only repeated the tab's name.</li>
+<li><b>Clear History</b> on Home hides the whole recent-files history at once.</li>
+<li>Stash Shelf (Pro): no scroll bar. A <b>+N</b> button lists everything on the shelf, and Copy All, Move All and Clear Shelf are on a right-click of the shelf's blank space.</li>
+<li>On macOS 26, the toolbar buttons start at the file pane's left edge.</li>
+<li><b>Copying to a FAT32 disk:</b> a file of 4 GB or more is refused before the copy starts, with a message naming the file, instead of failing after 4 GB were written. The other items still copy. This covers copies from the Mac, a server or a phone.</li>
+<li>A tab or window on the startup disk is titled with the disk's name ("Macintosh HD") instead of "/".</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>The <b>What's Using This?</b> window opens over the Explorer window instead of in the bottom-left corner of the screen.</li>
+<li>Selecting the startup disk no longer shows a size larger than the disk: a folder's size stops at other drives and network shares mounted inside it. The preview pane shows a spinner while a folder is still being measured.</li>
+<li>After deleting several files on a NAS, the last one no longer stays in the list until you leave the folder.</li>
+</ul>
+]]></description>
+            <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.7.0.dmg" length="13395419" type="application/octet-stream" sparkle:edSignature="8XFCtHZ92rRvdmeN8+io9sZBNDItBrRD0DQzUHdDLCGd32aqXPr/ZMgJKGFwe52FYGtuFkmBqCLMp93uJr2VBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer59-57.delta" sparkle:deltaFrom="57" length="6925242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HOakx1TaS20DmAPlX0ey1B0E19o/L8SDNLWWQe/SkvGJzlBwrZSjghtSe6pkwJSQ64IDwaFCQ4H7Ebh3GOalBQ=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer59-56.delta" sparkle:deltaFrom="56" length="6936274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1wYZnSJWPxOFumsedw7bNKOag7mXZB38PfGvHZ0+HuprnUmbFJMHVpiWceWXwW3x8oEegKjCZBRvHGwe1E/NCQ=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer59-55.delta" sparkle:deltaFrom="55" length="6946606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V11nQStrPQz/sCj5EoJoo8rMNlWI0Y1QXsn6p+wmpmseVWf7TKfgPgNbbsBUvaNIAMgY9grHpVaR+Rp+zXenBg=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer59-54.delta" sparkle:deltaFrom="54" length="6986238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VT4DCmJoz/MQH0zikmv9fs0YRcZN3RmHQCv5nqitwPClU1cqFIy6go4VKEKZca3OT2G+QZuH49lCfuGEsyhHBQ=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer59-53.delta" sparkle:deltaFrom="53" length="7047742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LQfw4NDLo9MOVEwjtEX1pW5zd7SsK6vdQYWj/wgwR7q4reCbChsZTvga/7awNbriskWmO4hl2CFnqsgRqYLeBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.6.4</title>
             <pubDate>Wed, 25 Nov 2026 00:39:34 +0900</pubDate>
             <sparkle:version>57</sparkle:version>
             <sparkle:shortVersionString>1.6.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Changed</h3>
-<ul>
-<li><b>Upgrade to Pro</b> now opens the Explorer buy page on yjlab.io. Pro is sold through Paddle: the license file downloads right after checkout and is also emailed to you. In Korea you can pay ₩25,000 with a card, Naver Pay or Kakao Pay.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>Deleting a big folder on a NAS (or anywhere without a Trash) now shows real progress: the bar moves file by file instead of sitting still until the end, and <b>Cancel</b> stops right away, even inside the folder.</li>
-<li>Files dragged out of a zip can be dropped onto a folder in the address bar, just like onto the folder tree. Files dragged from other apps, like Mail attachments, work there too.</li>
-</ul>
-]]></description>
             <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.6.4.dmg" length="7726510" type="application/octet-stream" sparkle:edSignature="wIjzsCfL0bT9Apz+OOAqnCaXmMaezu1IypI6M6xNvhe31B+HgKsmFekx/AP5Z6pZmzhkfjV9wE6Ilxm0WxXvDg=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer57-56.delta" sparkle:deltaFrom="56" length="555330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GFsO9x5Eim2u5Fk3fVBjTP3sGFA0A2evI8ekl6elbNJPfoPjlJG5TUIpDjq/ieTD2Fks94IUHf1l4ld1Pp5HDA=="/>
@@ -40,21 +99,6 @@
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer56-53.delta" sparkle:deltaFrom="53" length="882554" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y0bgXVB384Jps4K5unouM5WmIkgxNXgDQh3F2WI8JM7zq1a1OOwhF0wT4+/2GZoXORgFDKs6A7ELt4DYYAJIBA=="/>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer56-52.delta" sparkle:deltaFrom="52" length="4364926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3wQQrWSriFm6sZUYN/jry4iJcRPMlFxHnEa/U4e9LawcKZryPSClzUZFNkoXz9bBP4b4qwnHA9fsDOeeQwnLCQ=="/>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer56-51.delta" sparkle:deltaFrom="51" length="4376422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8o0HLDnMCRG1cGQDY4r3vDUgWotRuyOgph//8/jtge7WNAmLfpPNoqDBwxHhoWpK4T+pLNpekbSYBHtWyeufDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.6.2</title>
-            <pubDate>Thu, 05 Nov 2026 12:25:18 +0900</pubDate>
-            <sparkle:version>55</sparkle:version>
-            <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.6.2.dmg" length="7708203" type="application/octet-stream" sparkle:edSignature="XDX1MWlzlrKv055W/dkB9adIl/GAoVlNfKlR9ILWF6ST+Oa4dVty/LnOUZAB6VOnYsQnDEJuO+3/GCBjGsCtCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer55-54.delta" sparkle:deltaFrom="54" length="713742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PlylUgGoesDQlwgDCLoQ7x+oId7VBfZn2XMb0nW4ecaKja2hv0954FXzsJ5tEV/Skl8C8vkbtqqPV7GGTUNSCQ=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer55-53.delta" sparkle:deltaFrom="53" length="872658" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mNcdRhmqHEc8gr78GtdjTmbl7vwvix1vv4kaUrE7rHMEYuo3xVjrm/F3WEFkq7D1JwFUbaUkqvKWn3rDK3N8DQ=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer55-52.delta" sparkle:deltaFrom="52" length="4372526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dZwjLjM8ERCsqXSTa6e9c/jDj9xrJCNSVXC3PHT1tJA/BRo4dmayokyccuM0ozROgtAUP1E19/2VbXn7a82VAg=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer55-51.delta" sparkle:deltaFrom="51" length="4372650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m8+b8oPBpNQPNKSMDZGgSVIY8ViLn5C5mlTlSp4zDKso6Eb+jQVUX7yzfaSRKtrJt9n34+hxTmJpOqbcgksaAg=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer55-50.delta" sparkle:deltaFrom="50" length="4375090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TKZ7DSlV84u6SVRuTSX71wqzbXzYb5T8Dhpx4YnAm7I8CqgDM5jQDD+EHpDve72sGKh00bX7A8AN1x5fI+Q0DQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
