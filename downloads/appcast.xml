@@ -3,16 +3,36 @@
     <channel>
         <title>Explorer</title>
         <item>
+            <title>1.7.2</title>
+            <pubDate>Thu, 10 Dec 2026 16:58:01 +0900</pubDate>
+            <sparkle:version>61</sparkle:version>
+            <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Added</h3>
+<ul>
+<li><b>Connect to Server… in the sidebar (Pro):</b> the <b>Network</b> group is always shown and ends with a <b>Connect to Server…</b> row, so adding an SFTP, FTP, WebDAV or S3 server no longer needs the File menu or ⌘K.</li>
+<li><b>View ▸ Show Filter Bar (Pro):</b> turn the filter bar above the file list off or on. Turning it off also clears the type, date and size filters.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><b>Window looked inactive after a permission prompt at launch:</b> when macOS asked for access to network volumes as the app started, the window kept grey title-bar buttons and a dimmed sidebar until you switched to another app and back.</li>
+</ul>
+]]></description>
+            <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.7.2.dmg" length="13407204" type="application/octet-stream" sparkle:edSignature="cRvU0UQCtjNHZkyc/aZGgcJQbl3gyoO9ia+ur4D1OByK6XZN88fwEMTrZAEkXehnUVMRg5vGdLhTqTr+ZKYLCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer61-60.delta" sparkle:deltaFrom="60" length="1203798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vHbuzfrxLNXhMUNZShst3vVkogirT82q+egvrhYeL6HyEuPB/4hJNEOoqDU5uOJMOLI2VzEVZtkSNjX9+mR9AQ=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer61-59.delta" sparkle:deltaFrom="59" length="1214794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UWniIKdZN86Pobiyj3lU83ov10weVuukqOYuMkQqBX4ZMz/59ensqxR2gGJVigMcZvrLbYkrJp5hqcPezY5mBA=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer61-57.delta" sparkle:deltaFrom="57" length="6949974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jSMAoIbw6CP1yWm/ZTBiWOmEp3759Cup/aWLEH5t0zK0AoAxYKjRR93JPKbEbWBgnbRNvwMIm3gXzbij5A98BQ=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer61-56.delta" sparkle:deltaFrom="56" length="6967514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e22SN9CUjw3Y3HS/mSG7xRmS+Tq1zIzUt7+zYNiAti8hD2eDKb7tub87J9lazDw99JDeFYYcZSfucB3V2ZwnAw=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer61-55.delta" sparkle:deltaFrom="55" length="6964866" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/M+Ah1Tkom/LiEkKXZhFrZkMeyBcb/sQAB6S4au1OxsOT924RKKjuxMUdBHJqQmgYl4bBpBcJDG+Brjx0tOFBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.7.1</title>
             <pubDate>Thu, 10 Dec 2026 03:34:12 +0900</pubDate>
             <sparkle:version>60</sparkle:version>
             <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Changed</h3>
-<ul>
-<li><b>Help ▸ Upgrade to Explorer Pro…</b> is no longer shown once you have Pro.</li>
-</ul>
-]]></description>
             <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.7.1.dmg" length="13397017" type="application/octet-stream" sparkle:edSignature="/evi9aHddaGNzp4CyBcl+7vUpRDeZqSe+aigKgBiwboSiySc7h7B9Q9M2Afom+caediU5E+EygVIJjmm2OVUDw=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer60-59.delta" sparkle:deltaFrom="59" length="531702" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S3+DkiXS4QwB49wjbbZA+D4CqNJ9aFJ+37uXi+H5BT6X1lWGNM30j0ZfMQ0njJgx9Bdi3ctRmljUpKbiOQXMBQ=="/>
@@ -35,21 +55,6 @@
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer59-55.delta" sparkle:deltaFrom="55" length="6946606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V11nQStrPQz/sCj5EoJoo8rMNlWI0Y1QXsn6p+wmpmseVWf7TKfgPgNbbsBUvaNIAMgY9grHpVaR+Rp+zXenBg=="/>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer59-54.delta" sparkle:deltaFrom="54" length="6986238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VT4DCmJoz/MQH0zikmv9fs0YRcZN3RmHQCv5nqitwPClU1cqFIy6go4VKEKZca3OT2G+QZuH49lCfuGEsyhHBQ=="/>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer59-53.delta" sparkle:deltaFrom="53" length="7047742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LQfw4NDLo9MOVEwjtEX1pW5zd7SsK6vdQYWj/wgwR7q4reCbChsZTvga/7awNbriskWmO4hl2CFnqsgRqYLeBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.6.4</title>
-            <pubDate>Wed, 25 Nov 2026 00:39:34 +0900</pubDate>
-            <sparkle:version>57</sparkle:version>
-            <sparkle:shortVersionString>1.6.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.6.4.dmg" length="7726510" type="application/octet-stream" sparkle:edSignature="wIjzsCfL0bT9Apz+OOAqnCaXmMaezu1IypI6M6xNvhe31B+HgKsmFekx/AP5Z6pZmzhkfjV9wE6Ilxm0WxXvDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer57-56.delta" sparkle:deltaFrom="56" length="555330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GFsO9x5Eim2u5Fk3fVBjTP3sGFA0A2evI8ekl6elbNJPfoPjlJG5TUIpDjq/ieTD2Fks94IUHf1l4ld1Pp5HDA=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer57-55.delta" sparkle:deltaFrom="55" length="620010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jKRV7/Go8xi2HDnwyPPX3JPm4j17RG2L2cNdPWTJtmze/jEPMf80Qavpun4YjJFCh4PbziI8JQZEfdOsEuB8BA=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer57-54.delta" sparkle:deltaFrom="54" length="807214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TCsI4dtaY8S+lQtdAN0W7liyk0YwpO7ZPkklZAcSY+d1ym1l/p15x3y6FRUtbbUw3POw7bi4t8RgFdEHCNtfCQ=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer57-53.delta" sparkle:deltaFrom="53" length="929666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MyW+FjY8T83npTUdkZoV54k6+N6cbQ4GIUJUTzxGPZNxX7wcka31hsS3B0l8DEa9GwVJPCqtDdHvOnf1wKj/Ag=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer57-52.delta" sparkle:deltaFrom="52" length="4384014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3GzpO2dD1lViYltwiY0vqXwwUfTLL4EwRD3isD2WVDrZ5UUG5jdx5gjuJQxm/ETVcWpw25Kin2p/EbQQqgtbCQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
