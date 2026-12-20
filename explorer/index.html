@@ -395,7 +395,7 @@
           <a class="btn btn-primary" href="/downloads/Explorer-for-Mac.dmg">Free download</a>
           <button class="btn btn-ghost" id="rn-open" type="button" aria-haspopup="dialog">Release notes</button>
         </div>
-        <p class="cta-meta reveal d4">Version 1.8.0 · English &amp; 한국어 · macOS 14 Sonoma or later · Apple Silicon &amp; Intel</p>
+        <p class="cta-meta reveal d4">Version 1.9.0 · English &amp; 한국어 · macOS 14 Sonoma or later · Apple Silicon &amp; Intel</p>
       </div>
       <div class="hero-visual reveal d3">
         <img src="../images/explorer-icon.png" alt="Explorer for Mac app icon" />
@@ -620,6 +620,15 @@
     <button class="rn-close" id="rn-close" type="button" aria-label="Close">&times;</button>
   </div>
   <div class="rn-body">
+    <article class="rn-version">
+      <h3>1.9.0 <span class="rn-date">2026-12-20</span></h3>
+      <ul>
+        <li><strong>GPS units and other USB devices that share their files (Pro):</strong> a device that shows up as a folder in Windows File Explorer but as nothing on a Mac, a Garmin GPS for one, now appears under <strong>This Mac</strong> with its own name. Open it to browse its storage, copy files to and from the Mac, make folders, rename and delete, as with an Android phone. Set the device to its file-transfer mode first (usually called <strong>MTP</strong> in its own settings). Nothing is installed on the Mac or the device. Tested with a Garmin Foretrex 801.</li>
+        <li><strong>Read-only devices:</strong> a device that only lets its files be read can be browsed and copied from; changes are refused with a plain message.</li>
+        <li><strong>Copying to and from a slow device shows its progress</strong> as the file moves, instead of jumping from 0% to done.</li>
+        <li><strong>Fixed:</strong> the preview pane no longer stalls on a text file that is one very long line (a GPX track, minified JSON or XML). Selecting such a file with the preview pane open could make right-click menus open late and the window stop responding for a long time, and used a great deal of memory.</li>
+      </ul>
+    </article>
     <article class="rn-version">
       <h3>1.8.0 <span class="rn-date">2026-12-12</span></h3>
       <ul>

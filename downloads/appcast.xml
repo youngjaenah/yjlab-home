@@ -3,29 +3,40 @@
     <channel>
         <title>Explorer</title>
         <item>
+            <title>1.9.0</title>
+            <pubDate>Sun, 20 Dec 2026 15:11:19 +0900</pubDate>
+            <sparkle:version>65</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Added</h3>
+<ul>
+<li><b>GPS units and other USB devices that share their files (Pro):</b> a device that shows up as a folder in Windows File Explorer but as nothing on a Mac — a Garmin GPS, for one — now appears under <b>This Mac</b> with its own name. Open it to browse its storage, copy files to and from the Mac, make folders, rename and delete, as with an Android phone. Set the device to its file-transfer mode first (usually called <b>MTP</b> in its own settings). Nothing is installed on the Mac or the device. Tested with a Garmin Foretrex 801.</li>
+<li>A device that only lets its files be read can be browsed and copied from; changes are refused with a plain message.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><b>Copying to and from a slow device shows its progress</b> as the file moves, instead of jumping from 0% to done.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><b>The preview pane no longer stalls on a text file that is one very long</b> line<b> (a GPX track, minified JSON or XML). Selecting such a file with the</b> preview pane open could make right-click menus open late and the window stop responding for a long time, and used a great deal of memory.</li>
+</ul>
+]]></description>
+            <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.9.0.dmg" length="13863501" type="application/octet-stream" sparkle:edSignature="xdIq/hJnDqoOOO8B7mDcW/mf5Xtf4wEfbjcKBQcDUgiXAM3s0lFgoUJiM5FgfVedkoslibwjqdadr2urKTYhDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer65-64.delta" sparkle:deltaFrom="64" length="1573362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pTgRVJBU/0fcYIPUNlovjexj5QT2ylJF+2W5I/8UQrFjdAa1snsoz460EkSN4+ybv09S8xXXIFn3ViCGk0J7Ag=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer65-61.delta" sparkle:deltaFrom="61" length="2161378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="i3isK/ynMoofZd4MkLyMuM7I+kivqCQvpTUqjEhOs7v8H3Uw9cZfdytMFCXBDwtppIZrUkwq6oh0BuMyW88uCg=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer65-60.delta" sparkle:deltaFrom="60" length="2212446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1hUozApaDjraCc2IT/HwO8M0YjEfkBw7ERcebVkZQmsxKewSh1dp7kBy0/EsOS/R8idUoRbDR7gZzWIc2WtYCg=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer65-59.delta" sparkle:deltaFrom="59" length="2201246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mn6cwIGpCBFNjQy6+UfT1vSA5HRx4jcg60oBcBGXNanGXWFMwL9MJvFX+hYfnhFMIH/InJUrazuzClmHz7o9Dw=="/>
+                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer65-57.delta" sparkle:deltaFrom="57" length="7416854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cfflwNB7pDtGcSpfz9zbrtBYv0gfjiPzpEzT+cbmky9M/5pUFDfhBFwRCWQqD57GSBGz6cAbvxAKxzpXcAnDCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.8.0</title>
             <pubDate>Sat, 12 Dec 2026 21:29:03 +0900</pubDate>
             <sparkle:version>64</sparkle:version>
             <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Added</h3>
-<ul>
-<li><b>Erase a drive (Pro, website edition):</b> right-click a USB stick, an external drive or a memory card in the sidebar ▸ <b>Erase…</b> (or <b>Tools ▸</b> Erase Drive…<b>) to give it a new name and format: </b>exFAT<b> (the default,</b> for Windows and Mac), <b>MS-DOS (FAT32)</b>, <b>APFS</b> or <b>Mac OS Extended</b> (Journaled)<b>. The sheet shows what is on the drive, asks once before</b> erasing, and says what happened if the drive is in use, locked or pulled out. The Mac's own disk and internal disks never offer it. No administrator password is asked for.</li>
-</ul>
-<ul>
-<li><b>Extract All (Pro):</b> right-click one or more archives (ZIP, 7z, RAR, tar) ▸ <b>Extract All</b> unpacks each into a folder named after it, beside the archive. An archive that holds exactly one folder gives that folder.</li>
-<li><b>Password-protected ZIPs (Pro):</b> unpacking one, or opening, previewing or copying a file out of one, asks for its password — once per archive, for as long as you stay in it. Both the AES and the older ZIP protection work, including Korean passwords set on Windows. The password is kept in memory only and forgotten when you leave the archive or quit. Protected 7z and RAR archives say they can't be opened here. Files that stay locked (a second password you chose not to give) are listed when the unpacking ends instead of being left out without a word.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li><b>Sorting by a date with "Always show folders first" off:</b> folders now stay above files whether the newest or the oldest comes first, as in Windows Explorer. Name and the other columns still move the folders to the bottom when descending; Size still mixes folders and files.</li>
-<li><b>Shorter right-click menu in the file list:</b> commands that can't be used on the clicked item (Open in New Tab on a file, Analyze Disk Usage on a file, Paste with nothing to paste…) are left out instead of shown dimmed. On an archive, <b>Browse Archive</b> and <b>Open with Default App</b> are gone: <b>Open</b> already browses it, and the unpacking app is in <b>Open With</b>.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li><b>Empty folders inside an archive</b> are created when you unpack it, paste from it or drag out of it. They used to be left out unless the empty folder was the item you picked.</li>
-</ul>
-]]></description>
             <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.8.0.dmg" length="13725919" type="application/octet-stream" sparkle:edSignature="vWybVA9uQZtTyJozervOMWZjSbNjO6phC2KvRtD/CcRZxnaG92khxupDzrlaaVkIwbRbqOFveq5aHscvl/rVDw=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer64-61.delta" sparkle:deltaFrom="61" length="1949742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ana0IWH+HsDDsqU/0WdJE+TIXF9XfCs+zzEHGaKi99sop74Vz/mSkQOXP+hLtpMA4MwdvTq9IMfTul05+WCQDg=="/>
@@ -48,21 +59,6 @@
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer61-57.delta" sparkle:deltaFrom="57" length="6949974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jSMAoIbw6CP1yWm/ZTBiWOmEp3759Cup/aWLEH5t0zK0AoAxYKjRR93JPKbEbWBgnbRNvwMIm3gXzbij5A98BQ=="/>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer61-56.delta" sparkle:deltaFrom="56" length="6967514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e22SN9CUjw3Y3HS/mSG7xRmS+Tq1zIzUt7+zYNiAti8hD2eDKb7tub87J9lazDw99JDeFYYcZSfucB3V2ZwnAw=="/>
                 <enclosure url="https://www.yjlab.io/downloads/updates/Explorer61-55.delta" sparkle:deltaFrom="55" length="6964866" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/M+Ah1Tkom/LiEkKXZhFrZkMeyBcb/sQAB6S4au1OxsOT924RKKjuxMUdBHJqQmgYl4bBpBcJDG+Brjx0tOFBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.7.1</title>
-            <pubDate>Thu, 10 Dec 2026 03:34:12 +0900</pubDate>
-            <sparkle:version>60</sparkle:version>
-            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://www.yjlab.io/downloads/updates/Explorer-for-Mac-1.7.1.dmg" length="13397017" type="application/octet-stream" sparkle:edSignature="/evi9aHddaGNzp4CyBcl+7vUpRDeZqSe+aigKgBiwboSiySc7h7B9Q9M2Afom+caediU5E+EygVIJjmm2OVUDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer60-59.delta" sparkle:deltaFrom="59" length="531702" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S3+DkiXS4QwB49wjbbZA+D4CqNJ9aFJ+37uXi+H5BT6X1lWGNM30j0ZfMQ0njJgx9Bdi3ctRmljUpKbiOQXMBQ=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer60-57.delta" sparkle:deltaFrom="57" length="6922858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bll1JBfaDBADrHG6WePaCu91tlo8A1q7Wju86dfDqJyH/mkX4ghDo8Aeu2fiP/T1icEed1Uw/Mdjb1kruQB6Bw=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer60-56.delta" sparkle:deltaFrom="56" length="6942826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VflVcqt0CZIFa3yaUGFkmdaWec8FeQ1xWuEeCmn1n3hV98dS11wwFz/uql12OHhV9QhseutK5PbMogG8LYhEDw=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer60-55.delta" sparkle:deltaFrom="55" length="6942122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B9uYtPXo+aqvN/mSNnHqtGaq1HdKbLuznHdEhm0DcDe9K4DdpWJmtwk81QcYchyq4Qy5L6VY128QHt71LgguDg=="/>
-                <enclosure url="https://www.yjlab.io/downloads/updates/Explorer60-54.delta" sparkle:deltaFrom="54" length="6989938" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gMDUUjEpOdUWg4d4k0cU5a0AnL+2WyI9EYMMNIDwdvqPZvKERdXqHi11ClhQMbIQPe/woAQ2tATguRA8NaXtBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
