@@ -3,16 +3,31 @@
     <channel>
         <title>MoonGuide</title>
         <item>
+            <title>1.0.3</title>
+            <pubDate>Sun, 20 Dec 2026 20:59:23 +0900</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Fixed</h3>
+<ul>
+<li>Unplugging the camera no longer leaves the app stuck. A command sent to a camera that was just unplugged could wait forever, and Acknowledge and Disconnect waited behind it. Commands to the camera now give up after a few seconds, and none are sent once the camera is gone. Because the release of the ST-4 lines cannot be confirmed on an unplugged camera, MoonGuide says so. If reconnecting fails afterwards, quit and reopen MoonGuide.</li>
+<li>The tracking error graph no longer keeps zooming in and out. Both axes now change in fixed steps.</li>
+<li>Calibration no longer fails with "too noisy" because of one uneven move. Each direction now starts with one extra move that takes up gear backlash and is not measured, and a single stray step in a direction (a gust, the gears catching up) is set aside. Directions that keep moving unevenly still fail, and the message now points to backlash, wind or vibration and to the calibration settings instead of the seeing.</li>
+</ul>
+]]></description>
+            <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide-1.0.3.dmg" length="5692110" type="application/octet-stream" sparkle:edSignature="4Hd+lI/PY2E+FBP5/05jUwnwFYZopxc6cQ2Ri7aZMxJkZZD72rYNmR4ZhopLo/3MedQs/E3/u6fDd5Ln9LZ6Cw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide4-3.delta" sparkle:deltaFrom="3" length="238182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zSVmmHnEtrBr2VJXrbnIh5PIFJhUsT/7aM9VpZ8O8YKNkc599qM/yk8N+HktRXKg2BB85/KlklWGhH8IVaW3CQ=="/>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide4-2.delta" sparkle:deltaFrom="2" length="1249306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wap/y3C1d7xkhTV8L6Mz+uFQzqnmuHxG3vIvxMwNh0peIdMIksIDwJBGehJaC6pJUSI1/xoonpa8pUf1NZUuCw=="/>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide4-1.delta" sparkle:deltaFrom="1" length="1392414" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jH4z3zPrJ9/Uvtguth7J5JIATocZtdkF7UJk+Smqbq/qD89UdNfX1ezZM+ecKvI7ceiFY31KueVDpuEArGyHCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.2</title>
             <pubDate>Fri, 04 Dec 2026 21:42:26 +0900</pubDate>
             <sparkle:version>3</sparkle:version>
             <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Added</h3>
-<ul>
-<li>Intel Macs (experimental). MoonGuide is now a universal app and also runs on Intel Macs with macOS 15. This has not been tested with a camera on a real Intel Mac yet; if you try it, please tell us how it goes at support@yjlab.io.</li>
-</ul>
-]]></description>
             <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide-1.0.2.dmg" length="5684272" type="application/octet-stream" sparkle:edSignature="E7GGXm8J1MN0q3PGAXHch1GcZtq3MLhQf7YkyNSPBByjnq60+TGMQOFzax0JJiYWJ1HtPDjne13c1TupwPNcDA=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide3-2.delta" sparkle:deltaFrom="2" length="1140342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LDSOh0WDQzKpOZKxzO1uQoTZXVC5DOhRgVUSdpvPNpKx1qM840n2IPlVZyGfBGzeUdoMI0XtSFW6kyN/4Nw8BQ=="/>
