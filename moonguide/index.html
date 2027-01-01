@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>MoonGuide — Keep the Moon exactly where you framed it</title>
-<meta name="description" content="MoonGuide is a free Mac app that autoguides on the Moon itself. It finds the lunar disk in a ZWO guide camera and sends small ST-4 corrections to your mount, by night, at twilight and in daylight." />
+<meta name="description" content="MoonGuide is a free app for Mac and Windows that autoguides on the Moon itself. It finds the lunar disk in a ZWO guide camera and sends small ST-4 corrections to your mount, by night, at twilight and in daylight." />
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="canonical" href="https://www.yjlab.io/moonguide/" />
@@ -313,7 +313,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow reveal d1"><span class="nocaps">macOS</span> · Moon autoguiding</p>
+        <p class="eyebrow reveal d1"><span class="nocaps">macOS</span> · Windows · Moon autoguiding</p>
         <h1 class="reveal d2">Keep the Moon exactly where you framed it.</h1>
         <p class="lead reveal d3">Even a good mount lets the Moon slowly drift out of frame. MoonGuide watches the Moon itself through a ZWO guide camera and nudges your mount back with small ST-4 corrections, so long lunar videos, mosaics and time-lapses stay put.</p>
         <ul class="feat reveal d3">
@@ -325,10 +325,11 @@
           <li>Try it without hardware in simulation mode</li>
         </ul>
         <div class="hero-cta reveal d4">
-          <a class="btn btn-primary" href="/moonguide/downloads/MoonGuide.dmg">Free download</a>
+          <a class="btn btn-primary" href="/moonguide/downloads/MoonGuide.dmg">Download for Mac</a>
+          <a class="btn btn-primary" href="/moonguide/windows/MoonGuide.exe">Download for Windows</a>
           <button class="btn btn-ghost" id="rn-open" type="button" aria-haspopup="dialog">Release notes</button>
         </div>
-        <p class="cta-meta reveal d4">Free · Version 1.0.2 · macOS 15 Sequoia or later · Apple Silicon (Intel experimental) · Notarized by Apple</p>
+        <p class="cta-meta reveal d4">Free · Version 1.1.0 · macOS 15 Sequoia or later, Apple Silicon (Intel experimental), notarized by Apple · Windows 11 on Intel or AMD (x64), <a href="#windows-warning">not signed yet</a></p>
       </div>
       <div class="hero-visual reveal d3">
         <img src="../images/moonguide-icon.png" alt="MoonGuide app icon" />
@@ -354,20 +355,21 @@
         </div>
         <div class="need">
           <span class="num">3</span>
-          <h3>A Mac with macOS 15 or later</h3>
-          <p>A MacBook or any other Mac with Apple Silicon (M1 or newer), running macOS 15 Sequoia or later. Intel Macs with macOS 15 are experimental: the app runs on them, but it hasn't been tested with a camera on a real Intel Mac yet. If you try it, tell us how it goes at <a href="mailto:support@yjlab.io">support@yjlab.io</a>.</p>
+          <h3>A Mac or a Windows PC</h3>
+          <p><strong>Windows:</strong> Windows 11 on an Intel or AMD PC (x64), with <a href="https://www.zwoastro.com/software/camera-driver/">ZWO's camera driver</a> installed. Windows on ARM and Windows 10 are not supported.</p>
+          <p><strong>Mac:</strong> Any Mac with Apple Silicon (M1 or newer), running macOS 15 Sequoia or later. Intel Macs with macOS 15 are experimental: the app runs on them, but it hasn't been tested with a camera on a real Intel Mac yet. If you try it, tell us how it goes at <a href="mailto:support@yjlab.io">support@yjlab.io</a>.</p>
         </div>
       </div>
 
-      <div class="rig" role="img" aria-label="Connection diagram: Mac, USB cable, ZWO camera, ST-4 cable, equatorial or Alt-Az mount">
+      <div class="rig" role="img" aria-label="Connection diagram: Mac or PC, USB cable, ZWO camera, ST-4 cable, equatorial or Alt-Az mount">
         <div class="rig-node">
           <svg viewBox="0 0 92 72" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true">
             <rect x="16" y="8" width="60" height="40" rx="4"/>
             <rect x="22" y="14" width="48" height="28" rx="1.5" fill="currentColor" opacity=".08" stroke="none"/>
             <path d="M6 56h80l-5 8H11z"/>
           </svg>
-          <strong>Mac</strong>
-          <span>macOS 15+<br>Apple Silicon</span>
+          <strong>Mac or PC</strong>
+          <span>macOS 15+<br>or Windows 11</span>
         </div>
         <div class="rig-link">
           <span class="cable">USB cable</span>
@@ -500,8 +502,9 @@
       <div class="steps">
         <div class="step">
           <span class="num">1</span>
-          <h3>Download &amp; drag</h3>
-          <p>Open the DMG and drag <strong>MoonGuide</strong> onto the Applications folder. No other software is needed, not even camera drivers.</p>
+          <h3>Download &amp; install</h3>
+          <p><strong>Mac:</strong> Open the DMG and drag <strong>MoonGuide</strong> onto the Applications folder. No other software is needed, not even camera drivers.</p>
+          <p id="windows-warning"><strong>Windows:</strong> Install ZWO's camera driver, then run the MoonGuide installer. The installer is not signed yet, so Windows shows &ldquo;Windows protected your PC&rdquo; and names no publisher: choose <strong>More info ▸ Run anyway</strong>. Download it only from this page. If Smart App Control is on, Windows blocks it.</p>
         </div>
         <div class="step">
           <span class="num">2</span>
@@ -511,10 +514,10 @@
         <div class="step">
           <span class="num">3</span>
           <h3>Stay up to date</h3>
-          <p>MoonGuide checks for new versions from <strong>MoonGuide ▸ Check for Updates…</strong> Updates are signed and installed only after you approve them.</p>
+          <p>MoonGuide checks for new versions from <strong>MoonGuide ▸ Check for Updates…</strong> on a Mac and <strong>Help ▸ Check for Updates</strong> on Windows. Updates are signed and installed only after you approve them.</p>
         </div>
       </div>
-      <p class="fineprint"><strong>Privacy.</strong> MoonGuide works offline. Settings, session logs and recorded frames stay on your Mac. The only network request is the update check. <strong>Third-party software.</strong> MoonGuide includes the ZWO ASI Camera SDK and <a href="https://libusb.info">libusb</a> (LGPL-2.1); their licenses are in the app bundle. Questions or problems? Write to <a href="mailto:support@yjlab.io">support@yjlab.io</a>.</p>
+      <p class="fineprint"><strong>Privacy.</strong> MoonGuide works offline. Settings, session logs and recorded frames stay on your computer. The only network request is the update check. <strong>Third-party software.</strong> MoonGuide includes the ZWO ASI Camera SDK and <a href="https://libusb.info">libusb</a> (LGPL-2.1); their licenses come with the app. Questions or problems? Write to <a href="mailto:support@yjlab.io">support@yjlab.io</a>.</p>
     </div>
   </section>
 </main>
@@ -532,6 +535,25 @@
     <button class="rn-close" id="rn-close" type="button" aria-label="Close">&times;</button>
   </div>
   <div class="rn-body">
+    <article class="rn-version">
+      <h3>1.1.0</h3>
+      <ul>
+        <li><strong>MoonGuide for Windows.</strong> First version for Windows 11 on Intel and AMD PCs (x64). It finds, calibrates and guides on the Moon the same way as the Mac app.</li>
+        <li><strong>Check before guiding.</strong> When MoonGuide starts, a small window shows the guide scope's focal length and the maximum guiding time.</li>
+        <li><strong>Maximum guiding time.</strong> Guiding can stop by itself after the time you set. Off by default.</li>
+        <li><strong>A calmer error graph.</strong> It shows the last five minutes, and its right edge is now. The error numbers are the average of the last second.</li>
+        <li><strong>Sleep.</strong> MoonGuide stops guiding and releases the ST-4 lines before the computer sleeps, shuts down or restarts.</li>
+        <li><strong>Simpler main window.</strong> Test pulses have a window of their own, and the current guiding target is always named.</li>
+      </ul>
+    </article>
+    <article class="rn-version">
+      <h3>1.0.3</h3>
+      <ul>
+        <li><strong>Unplugging the camera</strong> no longer leaves the app stuck.</li>
+        <li><strong>The error graph</strong> no longer keeps zooming in and out.</li>
+        <li><strong>Calibration</strong> no longer fails because of one uneven move.</li>
+      </ul>
+    </article>
     <article class="rn-version">
       <h3>1.0.2</h3>
       <ul>
