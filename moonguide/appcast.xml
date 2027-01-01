@@ -3,18 +3,48 @@
     <channel>
         <title>MoonGuide</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Fri, 01 Jan 2027 14:26:58 +0900</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Added</h3>
+<ul>
+<li>MoonGuide stops guiding and releases the ST-4 lines before the computer sleeps, shuts down or restarts, and says so afterwards. Guiding does not start again by itself.</li>
+<li>When MoonGuide starts, a small window shows the guide scope's focal length and the maximum guiding time, so that you can check them before guiding.</li>
+<li>Settings ▸ Guiding Time can limit how long guiding runs. Guiding then stops by itself, and the ST-4 lines are released. Off by default.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>The More menu shows the current guiding target with a check mark: the Moon's position at start (the default), the image center or a chosen position. The main window names it, too, and says before guiding starts when the Moon will be moved, for example back to the target of the last start. "Reset Target" is now "Moon's Position at Start", and asks first while guiding.</li>
+<li>The main window is simpler. The test pulses have a small window of their own (More ▸ Test Pulse…), which also sets the pulse length, shows how far the Moon moved, and has a Stop button. Stop Guiding, Esc and its shortcut now end a running test pulse, too.</li>
+<li>Record Frames and Replay are hidden unless "Show diagnostic tools" is turned on in Settings ▸ Advanced ▸ Diagnostics.</li>
+<li>Auto exposure is on in a new installation. An existing choice is kept.</li>
+<li>The error graph always shows the last five minutes, and its right edge is now. Before, it showed the last 300 frames, which was only 18 seconds with a fast camera, so normal drift looked much too lively. Each point is now the average of half a second, and the numbers Error X and Error Y are the average of the last second. Guiding itself is unchanged.</li>
+<li>When the camera cannot be opened, the message now says that another program may be using it.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>When the camera is unplugged, MoonGuide no longer says that the guide outputs were released. If a guide line could not be switched off, it says that the line may still be on and to unplug the ST-4 cable.</li>
+<li>When the computer's sleep disconnects the camera, MoonGuide says so, and no longer warns that an ST-4 line may still be on when all lines were already switched off.</li>
+<li>A longer "Longest single correction" set while the camera is connected now works at once. Before, the next move longer than the old limit ended in an internal error until the camera was reconnected.</li>
+<li>The settings in the session log and in the exported CSV files showed the numbers 0 and 1 as false and true.</li>
+</ul>
+]]></description>
+            <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide-1.1.0.dmg" length="5901751" type="application/octet-stream" sparkle:edSignature="xkYlykx3IZT07qK6qcPjkU6tjydaOr0AKYgr1xf5Y1y+207ArJuJg/zPRUatTvWN/iqOalCR/nGlfAiarWZ8CA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide5-4.delta" sparkle:deltaFrom="4" length="722570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y/DnqIMLHPu5s5q9L+xrNr9G5Hy44x/MjNU420NkKWuPwMC41kaRmucloNFV2yLuIExys10wSIzTJz9ozEDWAA=="/>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide5-3.delta" sparkle:deltaFrom="3" length="740534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W5Qv3c0zBcCKTNr2ehMSf+jJxd59Wy+qucsDBKF9lZd0Tc2POfSlS+Ygcmpce/tlpknUnVQ1jPOtbzlmXbiKBQ=="/>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide5-2.delta" sparkle:deltaFrom="2" length="1573950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VhcujUp7vc2y93EfCivBORWV0bj2v5iv+we2uFfnOY8pUsGf2Gum4prpJriz4QNekMK28FbicRIalgGlBgRgBg=="/>
+                <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide5-1.delta" sparkle:deltaFrom="1" length="1621758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SZtwSshQkVP7AKfP3Pk6Lvi42SywjfXWuI436kWdlKGQQo4Abt7XriM3k4ATXYjNaaeaYoPArHcexYJXTHKaBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Sun, 20 Dec 2026 20:59:23 +0900</pubDate>
             <sparkle:version>4</sparkle:version>
             <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Fixed</h3>
-<ul>
-<li>Unplugging the camera no longer leaves the app stuck. A command sent to a camera that was just unplugged could wait forever, and Acknowledge and Disconnect waited behind it. Commands to the camera now give up after a few seconds, and none are sent once the camera is gone. Because the release of the ST-4 lines cannot be confirmed on an unplugged camera, MoonGuide says so. If reconnecting fails afterwards, quit and reopen MoonGuide.</li>
-<li>The tracking error graph no longer keeps zooming in and out. Both axes now change in fixed steps.</li>
-<li>Calibration no longer fails with "too noisy" because of one uneven move. Each direction now starts with one extra move that takes up gear backlash and is not measured, and a single stray step in a direction (a gust, the gears catching up) is set aside. Directions that keep moving unevenly still fail, and the message now points to backlash, wind or vibration and to the calibration settings instead of the seeing.</li>
-</ul>
-]]></description>
             <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide-1.0.3.dmg" length="5692110" type="application/octet-stream" sparkle:edSignature="4Hd+lI/PY2E+FBP5/05jUwnwFYZopxc6cQ2Ri7aZMxJkZZD72rYNmR4ZhopLo/3MedQs/E3/u6fDd5Ln9LZ6Cw=="/>
             <sparkle:deltas>
                 <enclosure url="https://www.yjlab.io/moonguide/downloads/updates/MoonGuide4-3.delta" sparkle:deltaFrom="3" length="238182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zSVmmHnEtrBr2VJXrbnIh5PIFJhUsT/7aM9VpZ8O8YKNkc599qM/yk8N+HktRXKg2BB85/KlklWGhH8IVaW3CQ=="/>
