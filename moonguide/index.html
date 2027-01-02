@@ -166,6 +166,9 @@
   }
   .step h3 { font-size: 1rem; font-weight: 600; margin-bottom: 8px; letter-spacing: -0.01em; }
   .step p { font-size: 0.9rem; color: var(--ink-dim); line-height: 1.65; }
+  .phases-title { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; margin: 40px 0 16px; }
+  .phase svg { display: block; width: 48px; height: 48px; margin-bottom: 14px; }
+  .phases-note { font-size: 0.83rem; color: var(--ink-faint); line-height: 1.6; margin-top: 14px; max-width: 80ch; }
 
   /* feature grid */
   .tools { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
@@ -421,7 +424,7 @@
         <div class="step">
           <span class="num">1</span>
           <h3>Find the Moon</h3>
-          <p>Connect the camera. The preview starts and MoonGuide fits a circle to the lit edge of the Moon, so it also works on partial phases, down to about a 10 % crescent in testing.</p>
+          <p>Connect the camera. The preview starts and MoonGuide fits a circle to the lit edge of the Moon, so it works on partial phases too, not only at full Moon.</p>
         </div>
         <div class="step">
           <span class="num">2</span>
@@ -434,6 +437,25 @@
           <p>Guiding starts by itself after calibration and holds the Moon where it is. Click the preview to choose another position. A live graph shows the remaining tracking error.</p>
         </div>
       </div>
+      <h3 class="phases-title" id="phases">Which Moon phases work?</h3>
+      <div class="steps">
+        <div class="step phase">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#2a2d34"/><path d="M28 2A26 26 0 0 1 28 54A10.4 26 0 0 0 28 2Z" fill="#f2ead8"/></svg>
+          <h3>30 % lit or more: works well</h3>
+          <p>From a thick crescent through half and gibbous to full Moon. Roughly six days or more from new Moon.</p>
+        </div>
+        <div class="step phase">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#2a2d34"/><path d="M28 2A26 26 0 0 1 28 54A15.6 26 0 0 0 28 2Z" fill="#f2ead8"/></svg>
+          <h3>About 20 % lit: usually works</h3>
+          <p>MoonGuide may lose the Moon in some frames. Focus carefully and leave Auto exposure on.</p>
+        </div>
+        <div class="step phase">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#2a2d34"/><path d="M28 2A26 26 0 0 1 28 54A19.8 26 0 0 0 28 2Z" fill="#f2ead8"/></svg>
+          <h3>15 % lit or less: don't rely on it</h3>
+          <p>Too little of the edge is bright enough to measure, so guiding may not start. Roughly four days or less from new Moon.</p>
+        </div>
+      </div>
+      <p class="phases-note">Based on simulated Moons with realistic shading, plus a real photo of a 40 % Moon that was detected reliably. Haze, focus and your optics can shift these limits.</p>
     </div>
   </section>
 
